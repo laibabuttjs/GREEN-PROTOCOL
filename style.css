@@ -1,0 +1,412 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    background-color: #008d38;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    padding: 20px;
+}
+.nav-heading{
+    color: white;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+.nav-item{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+}
+.introbody{
+    background-color: #00ae47;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 550px;
+    margin-bottom: 100px;
+}
+.intro-heading{
+    color: white;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 60px;
+}
+.intro-imgcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.intro-img{
+     width: 160px;
+    height: 160px;
+    box-shadow: 0 0 10px #007000;
+    border-radius: 100px;
+}
+.intro-img-dotted{
+    width: 90px;
+    margin: 15px;
+}
+.problem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.problem-heading{
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00ae47;
+    border-bottom: 5px solid #84d1a6;
+    width: 80%;
+    padding: 10px 0px;
+}
+.problem-body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 45px;
+    margin-bottom: 100px;
+}
+.problem-para{
+    color: black;
+    font-size: 20px;
+    font-family: sans-serif;
+    text-align: center;
+    margin: 25px 15px;
+    width: 500px;
+}
+.problem-img{
+    height: 300px;
+}
+.solution{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.solution-heading{
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00ae47;
+    border-bottom: 5px solid #84d1a6;
+    width: 80%;
+    padding: 10px 0px;
+}
+.cards{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 5rem;
+    margin-bottom: 80px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    width: 200px;
+     gap: 20px;
+}
+.card1{
+    background-color: #008d38;
+}
+.card2{
+   background-color: rgb(0 191 84);
+}
+.card-img{
+    width: 150px;
+}
+.card-para{
+    color: white;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+.banner-main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 150px;
+    gap: 20px;
+    flex-direction: column;
+}
+.banner{
+    width: 800px;
+    height: 400px;
+    border: 5px solid #008d38;
+    display: flex;
+    position: relative;
+}
+.banner-img{
+    width: 400px;
+    height: 400px;
+}
+.banner-heading{
+    color: white;
+    background-color: #008d38;
+    width: max-content;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+}
+.top{
+    position: absolute;
+    top: 5rem;
+}
+.botom{
+    position: absolute;
+    bottom: 5rem;
+    right: 0px;
+}
+.business-model{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.model-heading{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00ae47;
+    border-bottom: 5px solid #84d1a6;
+    width: 80%;
+    padding: 10px 0px;
+}
+.para{
+    color: #00ae47;
+    text-align: center;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 40px;
+}
+.images-main{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+    width: 60%;
+    /* gap: 50px; */
+}
+.img{
+    overflow-clip-margin: content-box;
+    overflow: clip;
+    width: 150px;
+}
+.image-para{
+    color: #00ae47;
+    text-align: center;
+    font-size: 20px;
+    padding: 10px;
+}
+.image-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 30%;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+.para-top{
+    font-weight: bold;
+}
+span{
+    font-weight: bold;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px;
+}
+.example-heading{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00ae47;
+    border-bottom: 5px solid #84d1a6;
+    width: 80%;
+    padding: 10px 0px;
+}
+.example{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.example-arrow{
+    width: 30px;
+}
+.example-para{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    font-size: 25px;
+    color: #00ae47;
+}
+.image{
+    width: 250px;
+}
+.image2{
+    width: 150px;
+}
+.image3{
+    width: 350px;
+}
+.image-arrow{
+    width: 150px;
+}
+.coin{
+    width: 160px;
+    height: 10em;
+    margin-top: 4em;
+}
+.image-arrow2{
+    width: 170px;
+}
+.arrow{
+    width: 35px;
+}
+.arrowbig{
+    width: 65px;
+}
+p{
+    color: #00ae47;
+}
+.example-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.example-container2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 200px;
+}
+.advantage-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto 150px;
+    width: 80%;
+}
+.advantage-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 420px;
+    width: 45%;
+    background-color:#dcdcdc;
+}
+.advantage-image{
+    width: 100px;
+}
+.advantage-main2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 420px;
+    width: 45%;
+    background-color: #00ae47;
+}
+.advantage-para{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+}
+.advantage-para2{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+    color: white;
+}
+.profit{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.profit-heading{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00ae47;
+    border-bottom: 5px solid #84d1a6;
+    width: 80%;
+    padding: 10px 0px;
+}
+.profit-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 150px;
+}
+.profit-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(0, 159, 50);
+    width:  300px;
+    height: 350px;
+}
+.profit-middle{
+    background-color: rgb(0 191 84);
+}
+.profit-image{
+    width: 50%;
+    height: 50%;
+    object-fit: contain;
+}
+.profit-para{
+    color: white;
+    font-size: 30px;
+    margin: 20px;
+    text-align: center;
+}
+h3{
+    font-weight: bolder;
+    color: white;
+    font-size: 30px;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #00ae47;
+    height: 650px;
+}
+.bottom-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bottom-image{
+    width: 160px;
+    height: 160px;
+    box-shadow: 0 0 10px #007000;
+    border-radius: 100px;
+}
+.bottom-image-dotted{
+    width: 90px;
+    margin: 15px;
+}
+.ty{
+    color: white;
+    margin: 60px;
+    font-size: 50px;
+}
